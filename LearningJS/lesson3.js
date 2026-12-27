@@ -1,4 +1,8 @@
-//const is a variable declaration that allows you to create a block-scoped variable. It is used to store data that cannot be changed later in the program.
+// const creates a block-scoped variable that cannot be reassigned.
 
 const name = "Rômulo Costa";
-name = "Rômulo"; // This will throw an error because you cannot reassign a value to a constant variable.
+
+console.log(`My name is ${name}.`);
+
+// Reassigning a const variable is not allowed:
+// name = "Rômulo";
